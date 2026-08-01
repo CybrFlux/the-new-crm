@@ -1,0 +1,16 @@
+{
+    "name": "cybrflux/cybr-rm",
+    "description": "Agent-first intelligence and automation for CYBR-RM",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Webkul\\CybrRm\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.3",
+        "illuminate/database": "^12.0",
+        "illuminate/support": "^12.0"
+    }
+}

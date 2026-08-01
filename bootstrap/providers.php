@@ -10,6 +10,7 @@ use Webkul\Attribute\Providers\AttributeServiceProvider;
 use Webkul\Automation\Providers\WorkflowServiceProvider;
 use Webkul\Contact\Providers\ContactServiceProvider;
 use Webkul\Core\Providers\CoreServiceProvider;
+use Webkul\CybrRm\Providers\CybrRmServiceProvider;
 use Webkul\DataGrid\Providers\DataGridServiceProvider;
 use Webkul\DataTransfer\Providers\DataTransferServiceProvider;
 use Webkul\Email\Providers\EmailServiceProvider;
@@ -47,6 +48,7 @@ return [
     WorkflowServiceProvider::class,
     ContactServiceProvider::class,
     CoreServiceProvider::class,
+    CybrRmServiceProvider::class,
     DataGridServiceProvider::class,
     DataTransferServiceProvider::class,
     EmailTemplateServiceProvider::class,
