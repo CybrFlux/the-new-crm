@@ -334,7 +334,7 @@ return [
         ],
         'layouts' => [
             'powered-by' => [
-                'description' => 'Powered by :krayin, an open-source project by :webkul.',
+                'description' => ':cybrrm is CybrFlux\'s paid hosted CRM, based on :krayin by :webkul.',
             ],
             'header' => [
                 'mega-search' => [
@@ -2201,54 +2201,54 @@ return [
     'help' => [
         'index' => [
             'title' => 'Help & Resources',
-            'description' => 'Everything you need to get the most out of Krayin Admin — hosting, support and professional services, plus extensions and developer documentation.',
+            'description' => 'Everything you need to get the most out of CybrRM — CybrFlux\'s paid hosted CRM. Support, product access, and operator resources.',
             'contact-us' => 'Contact us',
             'view-all' => 'View all',
             'still-need-help-title' => 'Still need a hand?',
-            'still-need-help-description' => 'Talk to the Krayin team about hosting, custom development or anything else.',
+            'still-need-help-description' => 'Talk to the CybrFlux team about your CybrRM workspace or anything else.',
 
             'services' => [
                 'title' => 'Services & Resources',
                 'cloud-hosting' => [
-                    'title' => 'Cloud Hosting',
-                    'description' => 'Cost-effective, managed cloud hosting — try and launch Krayin on the cloud in minutes, fully optimised and scalable.',
+                    'title' => 'Hosted CRM',
+                    'description' => 'CybrRM is a paid hosted CRM. There is no free plan, and it is not offered as a self-host product.',
                 ],
                 'support' => [
                     'title' => 'Support & Maintenance',
-                    'description' => 'Dedicated technical support and ongoing maintenance plans to keep your CRM secure, updated and running smoothly.',
+                    'description' => 'Get help from CybrFlux to keep your hosted CybrRM workspace secure, updated, and running smoothly.',
                 ],
                 'extensions' => [
-                    'title' => 'Extensions',
-                    'description' => 'Browse official and community add-ons to extend Krayin with new connectors, channels and features.',
+                    'title' => 'Application Source',
+                    'description' => 'CybrRM is operated by CybrFlux. Application source lives in the CybrRM repository, with Krayin / Webkul attribution retained.',
                 ],
             ],
 
             'resources' => [
                 'title' => 'Documentation',
                 'user-docs' => [
-                    'title' => 'User Guide',
-                    'description' => 'Expert help for module integration, customisation, data migration, version upgrades and bespoke development.',
+                    'title' => 'Hosted Workspace',
+                    'description' => 'Open the live CybrRM workspace to manage leads, contacts, activities, and the rest of your CRM.',
                 ],
                 'dev-docs' => [
-                    'title' => 'Dev Docs & Blogs',
-                    'description' => 'Developer guides, tutorials and the latest articles to help you build, configure and stay up to date.',
+                    'title' => 'Product Notes',
+                    'description' => 'Read the CybrRM README for product facts, license attribution, and operator notes.',
                 ],
                 'api-docs' => [
-                    'title' => 'API Docs',
-                    'description' => 'Full REST API reference with endpoints, authentication and examples to integrate Krayin with your stack.',
+                    'title' => 'Repository',
+                    'description' => 'Application source for the hosted CybrRM product. This is not a self-host distribution or marketplace.',
                 ],
             ],
 
             'community' => [
                 'forums' => [
-                    'title' => 'Community Forums',
-                    'description' => 'Connect with thousands of other Krayin users and developers to share tips and solve problems.',
-                    'link' => 'Join the community',
+                    'title' => 'GitHub Issues',
+                    'description' => 'Track product work and report issues for the hosted CybrRM application with the CybrFlux team.',
+                    'link' => 'Open GitHub issues',
                 ],
                 'tutorials' => [
-                    'title' => 'Video Tutorials',
-                    'description' => 'Watch step-by-step video guides on setting up your CRM, configuring pipelines and managing users.',
-                    'link' => 'Browse YouTube channel',
+                    'title' => 'CybrFlux',
+                    'description' => 'CybrRM is built and operated by CybrFlux, a custom software and automation studio.',
+                    'link' => 'Visit cybrflux.online',
                 ],
             ],
         ],

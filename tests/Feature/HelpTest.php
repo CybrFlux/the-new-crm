@@ -7,10 +7,15 @@ it('shows the help page to an authenticated admin', function () {
         ->get(route('admin.help.index'))
         ->assertOk()
         ->assertSee('Help & Resources')
-        ->assertSee('Cloud Hosting')
-        ->assertSee('Extensions')
-        ->assertSee('krayincrm.com/cloud-hosting')
+        ->assertSee('Hosted CRM')
+        ->assertSee('CybrRM')
+        ->assertSee('CybrFlux')
+        ->assertSee('crm.srv998131.hstgr.cloud')
+        ->assertSee('cybrflux.online')
+        ->assertSee('github.com/CybrFlux/cybr-rm')
+        ->assertDontSee('krayincrm.com/cloud-hosting')
+        ->assertDontSee('forums.krayincrm.com')
         ->assertSee('Still need a hand?')
-        ->assertSee('Community Forums')
-        ->assertSee('Video Tutorials');
+        ->assertSee('GitHub Issues')
+        ->assertSee('Application Source');
 });

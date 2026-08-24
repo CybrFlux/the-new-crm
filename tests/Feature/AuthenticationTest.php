@@ -2,7 +2,11 @@
 
 it('can see the admin login page', function () {
     test()->get(route('admin.session.create'))
-        ->assertOK();
+        ->assertOK()
+        ->assertSee('CybrRM')
+        ->assertSee('CybrFlux')
+        ->assertSee('Krayin')
+        ->assertSee('Webkul');
 });
 
 it('can see the dashboard page after login', function () {
