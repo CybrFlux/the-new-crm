@@ -1,9 +1,11 @@
 {
     "name": "krayin/laravel-crm",
     "type": "project",
-    "description": "Krayin CRM",
+    "description": "CybrRM — CybrFlux paid hosted CRM (Krayin CRM fork)",
     "keywords": [
-        "framework",
+        "crm",
+        "cybrrm",
+        "cybrflux",
         "laravel"
     ],
     "license": "MIT",
